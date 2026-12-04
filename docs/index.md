@@ -110,7 +110,7 @@ data, `--collect-data` for known pure-data packages.
 
 ### Entry point
 
-`MainConfigFile` scaffolds a `main.py` containing a `main` function and an
+`EntryPointConfigFile` scaffolds a `main.py` containing a `main` function and an
 `if __name__ == "__main__"` guard — the target the executable is built from.
 Validation only checks that the text `def main` and the guard are present, so your
 own entry point is preserved.

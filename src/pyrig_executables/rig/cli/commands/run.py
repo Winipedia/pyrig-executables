@@ -2,7 +2,7 @@
 
 from runpy import run_path
 
-from pyrig_executables.rig.configs.executables.main import MainConfigFile
+from pyrig_executables.rig.configs.executables.entry_point import EntryPointConfigFile
 
 
 def run_main() -> None:
@@ -12,4 +12,4 @@ def run_main() -> None:
     `if __name__ == "__main__"` guard fires and calls `main`, mirroring how the
     built executable runs the same file.
     """
-    run_path(MainConfigFile.I.path().as_posix(), run_name="__main__")
+    run_path(EntryPointConfigFile.I.path().as_posix(), run_name="__main__")

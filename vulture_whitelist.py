@@ -8,8 +8,8 @@ from pyrig.rig.tools.base.tool import Tool
 
 from pyrig_executables.rig.cli.subcommands import run
 from pyrig_executables.rig.configs.executables.build import BuildExecutableConfigFile
+from pyrig_executables.rig.configs.executables.entry_point import EntryPointConfigFile
 from pyrig_executables.rig.configs.executables.icon import IconConfigFile
-from pyrig_executables.rig.configs.executables.main import MainConfigFile
 from pyrig_executables.rig.tools.executables.builder import ExecutableBuilder
 
 _COMMANDS = (run,)
@@ -27,7 +27,7 @@ _CONFIG_FILE_OVERRIDES = (
 _CONFIG_FILES = (
     BuildExecutableConfigFile,
     IconConfigFile,
-    MainConfigFile,
+    EntryPointConfigFile,
 )
 _TOOLS = (ExecutableBuilder,)
 _TOOLS_OVERRIDES = (

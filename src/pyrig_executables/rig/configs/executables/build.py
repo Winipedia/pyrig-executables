@@ -11,8 +11,8 @@ from pyrig_resources.rig.configs.resources.init import ResourcesInitConfigFile
 from pyrig_runtime.core.introspection.modules import replace_root_module
 
 from pyrig_executables.rig import resources
+from pyrig_executables.rig.configs.executables.entry_point import EntryPointConfigFile
 from pyrig_executables.rig.configs.executables.icon import IconConfigFile
-from pyrig_executables.rig.configs.executables.main import MainConfigFile
 from pyrig_executables.rig.tools.executables.builder import ExecutableBuilder
 
 
@@ -30,7 +30,7 @@ class BuildExecutableConfigFile(ShellConfigFile):
         command = PackageManager.I.run_args(
             *ExecutableBuilder.I.build_args(
                 name=f'{PackageManager.I.project_name()}-"${{OSTYPE}}"',
-                entry_point=MainConfigFile.I.path(),
+                entry_point=EntryPointConfigFile.I.path(),
                 icon=IconConfigFile.I.path(),
                 collect_all_modules=self.collect_all_modules(),
                 collect_data_modules=self.collect_data_modules(),

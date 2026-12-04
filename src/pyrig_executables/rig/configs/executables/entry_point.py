@@ -15,7 +15,7 @@ from pyrig_executables import main as main_module
 from pyrig_executables.main import main as main_func
 
 
-class MainConfigFile(CopyModuleConfigFile):
+class EntryPointConfigFile(CopyModuleConfigFile):
     """Scaffolding for the project's `main.py` entry-point module.
 
     Copies this plugin's own entry-point module into the target project as

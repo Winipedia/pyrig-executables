@@ -1495,7 +1495,7 @@ wheels = [
 
 [[package]]
 name = "pyrig-executables"
-version = "5.4.12"
+version = "5.5.0"
 source = { editable = "." }
 dependencies = [
     { name = "pyrig" },
